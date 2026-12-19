@@ -1,46 +1,62 @@
-# TidyMate: automatic file organizer for Windows
+<a href="https://tidymate.eratechnologiz.com.ng">
+<picture>
+  <source media="(max-width: 600px)" srcset=".github/readme/banner-mobile.svg">
+  <img src=".github/readme/banner.svg" alt="TidyMate. Messy files. Sorted. Preview first, undo anytime." width="100%">
+</picture>
+</a>
 
-**Messy files. Sorted.** TidyMate sorts your Downloads, Desktop and Documents folders in seconds, files invoices, receipts and bank statements by what's inside them, and keeps folders tidy automatically. Everything happens on your PC: no uploads, no tracking.
+**TidyMate sorts your Downloads, Desktop and Documents folders in seconds.** It files invoices, receipts and bank statements by what is inside them, and keeps folders tidy on its own. Everything happens on your computer: no uploads, no tracking.
 
-Website: **[everjoe-organizer.vercel.app](https://everjoe-organizer.vercel.app/)** · formerly *Everjoe Folder Organizer*
+### [Download for Windows](https://github.com/Everjoegr8/everjoe-organizer-downloads/releases/latest/download/TidyMate-Setup.exe) &nbsp;or&nbsp; [get it from the Microsoft Store](https://apps.microsoft.com/detail/9P83X4N9KN2K)
 
-![TidyMate preview before moving files](https://everjoe-organizer.vercel.app/img/shots/preview.jpg)
+Free plan, no sign-up. Windows 10 and 11, 64-bit. [Mac and Linux builds](#all-downloads) are here too.
 
-## Download (Windows 11 / 10, 64-bit)
+<img src=".github/readme/preview.jpg" alt="TidyMate showing a preview: 14 files will be moved, with the new place for each one listed before anything changes" width="100%">
+
+## What it does
 
 | | |
 |---|---|
-| **[Microsoft Store](https://apps.microsoft.com/detail/9P83X4N9KN2K)** | Recommended: automatic updates |
-| **[Installer (.exe)](https://github.com/Everjoegr8/everjoe-organizer-downloads/releases/latest/download/TidyMate-Setup.exe)** | Start menu shortcut and uninstaller |
-| [Portable app (.exe)](https://github.com/Everjoegr8/everjoe-organizer-downloads/releases/latest/download/TidyMate-Portable.exe) | No install needed |
-| [User Guide (PDF)](https://github.com/Everjoegr8/everjoe-organizer-downloads/releases/latest/download/TidyMate-User-Guide.pdf) | Step by step, with pictures |
-| [All versions](https://github.com/Everjoegr8/everjoe-organizer-downloads/releases) | Release history and SHA256 checksums |
+| **Shows you first** | You see every move before it happens. Sort by file type, date or extension. |
+| **Reads the file, not just its name** | Smart Rules look inside PDF, Word, Excel and PowerPoint files to spot invoices, receipts, bank statements, CVs and contracts, then rename them to one clear pattern. |
+| **Works while you don't** | Watch Folders file new downloads the moment they finish. |
+| **Takes it back** | Undo any move from History, even after a restart. |
+| **Flattens the mess** | Unpack folders inside folders, and share one set of rules across an office with export and import. |
+| **Stays careful** | It never deletes or overwrites a file, and never touches Windows folders, code projects or unfinished downloads. |
 
-Package managers (pending approval): `winget install Everjoe.TidyMate` · `choco install tidymate`
+## See it
 
-## Features
+| Smart Rules | Watch Folders |
+|---|---|
+| <img src=".github/readme/smart.jpg" alt="Smart Rules screen with rules for invoices, receipts, bank statements and screenshots"> | <img src=".github/readme/watch.jpg" alt="Watch Folders screen with two folders being watched"> |
+| **Organize** | **History and Undo** |
+| <img src=".github/readme/organize.jpg" alt="Organize screen where you choose a folder and how to sort it"> | <img src=".github/readme/history.jpg" alt="History screen listing past runs, each with an Undo button"> |
 
-- **Sort by file type, date or extension**, with a preview of every move
-- **Smart Rules** that read inside PDF, Word, Excel and PowerPoint files to file invoices, receipts, bank statements, CVs and contracts, renamed to a consistent pattern
-- **Watch Folders**: new downloads are filed the moment they finish
-- **Undo anytime** from History, even after a restart
-- **Unpack folders**, and export or import rules across an office
-- **Safe**: never deletes or overwrites a file, never touches Windows folders, code projects or unfinished downloads
+## All downloads
 
-| Organize | Smart Rules | Watch Folders | History & Undo |
-|---|---|---|---|
-| ![](https://everjoe-organizer.vercel.app/img/shots/organize.jpg) | ![](https://everjoe-organizer.vercel.app/img/shots/smart.jpg) | ![](https://everjoe-organizer.vercel.app/img/shots/watch.jpg) | ![](https://everjoe-organizer.vercel.app/img/shots/history.jpg) |
+| Your computer | Download |
+|---|---|
+| Windows, recommended | [Microsoft Store](https://apps.microsoft.com/detail/9P83X4N9KN2K), updates itself |
+| Windows installer | [TidyMate-Setup.exe](https://github.com/Everjoegr8/everjoe-organizer-downloads/releases/latest/download/TidyMate-Setup.exe) |
+| Windows, no install | [TidyMate-Portable.exe](https://github.com/Everjoegr8/everjoe-organizer-downloads/releases/latest/download/TidyMate-Portable.exe) |
+| Mac with Apple silicon (beta) | [TidyMate-macOS-arm64.dmg](https://github.com/Everjoegr8/everjoe-organizer-downloads/releases/latest/download/TidyMate-macOS-arm64.dmg) |
+| Mac with Intel (beta) | [TidyMate-macOS-x86_64.dmg](https://github.com/Everjoegr8/everjoe-organizer-downloads/releases/latest/download/TidyMate-macOS-x86_64.dmg) |
+| Linux, any | [TidyMate-x86_64.AppImage](https://github.com/Everjoegr8/everjoe-organizer-downloads/releases/latest/download/TidyMate-x86_64.AppImage) |
+| Debian and Ubuntu | [tidymate_amd64.deb](https://github.com/Everjoegr8/everjoe-organizer-downloads/releases/latest/download/tidymate_amd64.deb) |
+| User guide | [PDF, step by step with pictures](https://github.com/Everjoegr8/everjoe-organizer-downloads/releases/latest/download/TidyMate-User-Guide.pdf) |
+
+[Every version](https://github.com/Everjoegr8/everjoe-organizer-downloads/releases) comes with SHA256 checksums so you can check your download. On Chocolatey, run `choco install tidymate`. `winget install Everjoe.TidyMate` will work once winget approves the package.
 
 ## Plans
 
-TidyMate has a **free plan**. Paid plans (Personal, Pro, Business and Enterprise) add more folders, Smart Rules, Watch Folders and company branding, paid monthly or yearly in Naira (Paystack) or US dollars (Stripe). See [current prices](https://everjoe-organizer.vercel.app/#pricing).
+Start free. Personal, Pro, Business and Enterprise add more folders, more Smart Rules, more Watch Folders and company branding. Pay monthly or yearly, in Naira with Paystack or in US dollars with Stripe. [See current prices](https://tidymate.eratechnologiz.com.ng/#pricing).
 
 ## Help
 
-- Guide: [How to organize your Downloads folder automatically](https://everjoe-organizer.vercel.app/organize-downloads-folder)
-- Press kit: [everjoe-organizer.vercel.app/press](https://everjoe-organizer.vercel.app/press)
-- Email: [everjoe514myown@gmail.com](mailto:everjoe514myown@gmail.com)
+- [How to organize your Downloads folder automatically](https://tidymate.eratechnologiz.com.ng/organize-downloads-folder)
+- [Press kit](https://tidymate.eratechnologiz.com.ng/press)
+- Email [everjoe514myown@gmail.com](mailto:everjoe514myown@gmail.com)
 
 ---
 
-Designed & developed by **Everjoe** (Egwu Joseph Nnanna), ERA Technologiz, Lagos, Nigeria. Proprietary software, see [EULA.txt](EULA.txt). This repository only hosts the downloads.
+Designed and built by [Everjoe](https://github.com/Everjoegr8) (Egwu Joseph Nnanna) at [ERA Technologiz](https://eratechnologiz.com.ng), Lagos, Nigeria. Formerly Everjoe Folder Organizer. Proprietary software, see [EULA.txt](EULA.txt). This repository only hosts the downloads.
